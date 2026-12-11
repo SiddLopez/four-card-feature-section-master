@@ -6,6 +6,10 @@
     box-sizing: border-box;
 }
 
+h1, h2 {
+    all: unset;
+}
+
 :root {
     /* Primary colors */
     --Red: hsl(0, 78%, 62%);
@@ -22,3 +26,53 @@
     --elements-margin: 1.5rem;
 }
 
+/*################ Fonts styles ##################*/
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    color: var(--Grey500);
+}
+
+.title {
+    font-size: 2.1rem;
+}
+
+.description {
+    font-size: 0.8rem;
+    font-weight: 400;
+    text-align: center;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+.card {
+    
+    p {
+    color: var(--Grey400);
+    }
+}
+
+/* ################ Layout ###################### */
+.container {
+    background-color: var(--White);
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 5.5rem 0;
+}
+
+/* ############ Estilos de elementos ############## */
+
+span {
+    display: block;
+}
+.title {
+
+}

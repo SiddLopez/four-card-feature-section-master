@@ -40,7 +40,7 @@ body {
 }
 
 .description {
-    font-size: 0.8rem;
+    font-size: 0.9rem;
     font-weight: 400;
     text-align: center;
 }
@@ -50,7 +50,6 @@ body {
 }
 
 .card {
-    
     p {
     color: var(--Grey400);
     }
@@ -63,7 +62,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     padding: 5.5rem 0;
 }
@@ -73,6 +72,28 @@ body {
 span {
     display: block;
 }
-.title {
 
+.cards {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto auto;
+    gap: 1.5rem;
+}
+
+.card {
+    border: 1px solid black;
+    border-radius: 10px;
+    max-width: 25vw;
+    max-height: 15vw;
+    align-self: center;
+    padding: 2rem;
+}
+
+.supervisor {
+    grid-row: 1 / span 2;
+}
+
+.calculator {
+    grid-column: 3;
+    grid-row: 1 / span 2;
 }
